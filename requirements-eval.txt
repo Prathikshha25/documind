@@ -1,0 +1,5 @@
+-r requirements.txt
+ragas>=0.2
+datasets>=2.19
+langchain-anthropic>=0.2
+langchain-huggingface>=0.1

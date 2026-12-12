@@ -1,0 +1,14 @@
+[
+  {
+    "question": "REPLACE ME: a factual question answerable from one of your uploaded papers",
+    "ground_truth": "Optional reference answer (not needed for faithfulness / answer relevancy)"
+  },
+  {
+    "question": "REPLACE ME: a question whose answer spans two sections of a paper",
+    "ground_truth": ""
+  },
+  {
+    "question": "REPLACE ME: a question the papers do NOT answer (checks the system refuses instead of hallucinating)",
+    "ground_truth": ""
+  }
+]
